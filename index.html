@@ -13,17 +13,33 @@
 <body class="home-body">
     <header>
         <nav class="navbar">
-            <div class="nav-logo">HAVEN ESTATES</div>
+            <div class="nav-spacer" aria-hidden="true"></div>
 
-            <div class="nav-links">
-                <a href="index.html" target="_self" class="nav-active">Home</a>
-                <a href="properties.html" target="_self">Properties</a>
-                <a href="about.html" target="_self">About Us</a>
-                <a href="contact.html" target="_self">Contact</a>
-            </div>
+            <a href="index.html" class="nav-logo">HAVEN ESTATES</a>
 
-            <div class="nav-btn">
-                <a href="contact.html">Book a consultation</a>
+            <button
+                type="button"
+                class="nav-toggle"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-menu"
+            >
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <div class="nav-menu" id="nav-menu">
+                <div class="nav-links">
+                    <a href="index.html" target="_self" class="nav-active">Home</a>
+                    <a href="properties.html" target="_self">Properties</a>
+                    <a href="about.html" target="_self">About Us</a>
+                    <a href="contact.html" target="_self">Contact</a>
+                </div>
+
+                <div class="nav-btn">
+                    <a href="contact.html">Book a consultation</a>
+                </div>
             </div>
         </nav>
     </header>
