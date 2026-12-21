@@ -1386,6 +1386,80 @@ a {
     margin-top: 22px;
 }
 
+/* Office Location Section */
+.contact-location {
+    background-color: #EFEEE7;
+    padding: 76px 7.3%;
+}
+
+.contact-location-container {
+    max-width: 1216px;
+    margin: 0 auto;
+}
+
+.contact-location-container h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 46px;
+    font-weight: 400;
+    color: var(--primary-color);
+    margin-bottom: 34px;
+}
+
+.location-preview-card {
+    background-color: #DCE3DB;
+    border-radius: 6px;
+    padding: 46px 40px;
+}
+
+.location-eyebrow {
+    font-family: "Open Sans", sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    color: #69746F;
+    margin-bottom: 14px;
+}
+
+.location-preview-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 38px;
+    font-weight: 400;
+    color: var(--primary-color);
+    margin-bottom: 12px;
+}
+
+.location-details {
+    font-family: "Open Sans", sans-serif;
+    font-size: 13px;
+    line-height: 1.65;
+    color: #5C6360;
+    margin-bottom: 20px;
+}
+
+.location-map-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.location-map-link:hover {
+    text-decoration: underline;
+}
+
+.location-map-link .arrow {
+    font-size: 11px;
+    transition: transform 0.2s ease;
+}
+
+.location-map-link:hover .arrow {
+    transform: translate(2px, -2px);
+}
+
 
 
 /* RESPONSIVE DESIGN */
