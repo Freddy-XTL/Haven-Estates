@@ -894,6 +894,50 @@ a {
     margin-bottom: 0;
 }
 
+/* Mission & Vision Section */
+.mission-vision {
+    background-color: #EFEEE7;
+    padding: 70px 7.3%;
+}
+
+.mission-vision-container {
+    max-width: 1216px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.mv-card {
+    background-color: #F8F8F4;
+    padding: 44px 40px;
+}
+
+.mv-eyebrow {
+    font-family: "Open Sans", sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: #69746F;
+    margin-bottom: 18px;
+}
+
+.mv-card h3 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 36px;
+    font-weight: 400;
+    color: var(--primary-color);
+    margin-bottom: 16px;
+}
+
+.mv-card p {
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #5C6360;
+}
+
 
 
 /* RESPONSIVE DESIGN */
