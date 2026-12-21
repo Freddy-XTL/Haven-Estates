@@ -2102,8 +2102,6 @@ header {
 
 }
 
-
-
 /* =====================================
    ABOUT PAGE - RESPONSIVE DESIGN
 ===================================== */
@@ -2242,6 +2240,187 @@ header {
     .about-cta-btn {
         width: 100%;
         justify-content: center;
+    }
+
+}
+
+/* =====================================
+   CONTACT PAGE - RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    /* Hero Section */
+    .contact-hero {
+        padding: 64px 7.3% 68px;
+    }
+
+    .contact-hero-container h1 {
+        font-size: 52px;
+    }
+
+    /* Main Contact Grid */
+    .contact-main {
+        padding: 64px 7.3%;
+    }
+
+    .contact-main-container {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    .contact-info-card {
+        padding: 38px 32px;
+    }
+
+    .contact-form-wrapper h2 {
+        font-size: 40px;
+    }
+
+    /* Office Location */
+    .contact-location {
+        padding: 64px 7.3%;
+    }
+
+    .contact-location-container h2 {
+        font-size: 40px;
+    }
+
+    /* FAQ */
+    .contact-faq {
+        padding: 68px 7.3%;
+    }
+
+    .contact-faq-container h2 {
+        font-size: 42px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    /* Hero Section */
+    .contact-hero {
+        padding: 48px 24px 44px;
+    }
+
+    .contact-eyebrow {
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        margin-bottom: 18px;
+    }
+
+    .contact-hero-container h1 {
+        font-size: 40px;
+        line-height: 1.08;
+        margin-bottom: 16px;
+    }
+
+    .contact-hero-subtitle {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* Main Contact Section */
+    .contact-main {
+        padding: 44px 24px 56px;
+    }
+
+    .contact-main-container {
+        gap: 36px;
+    }
+
+    .contact-info-card {
+        padding: 32px 24px;
+    }
+
+    .contact-info-card h2 {
+        font-size: 32px;
+        margin-bottom: 28px;
+    }
+
+    .contact-info-group {
+        margin-bottom: 20px;
+    }
+
+    .contact-viewing-note {
+        margin-top: 24px;
+    }
+
+    /* Form */
+    .contact-form-wrapper h2 {
+        font-size: 36px;
+    }
+
+    .contact-form-subtitle {
+        font-size: 13.5px;
+        margin-bottom: 24px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-bottom: 16px;
+    }
+
+    .form-checkbox {
+        align-items: flex-start;
+        line-height: 1.5;
+    }
+
+    .form-checkbox input {
+        margin-top: 3px;
+        flex-shrink: 0;
+    }
+
+    .contact-submit-btn {
+        width: fit-content;
+        min-width: 210px;
+        justify-content: center;
+        padding: 15px 28px;
+    }
+
+    /* Office Location */
+    .contact-location {
+        padding: 52px 24px;
+    }
+
+    .contact-location-container h2 {
+        font-size: 34px;
+        line-height: 1.12;
+        margin-bottom: 24px;
+    }
+
+    .location-preview-card {
+        padding: 32px 24px;
+    }
+
+    .location-preview-card h3 {
+        font-size: 32px;
+    }
+
+    /* FAQ */
+    .contact-faq {
+        padding: 56px 24px;
+    }
+
+    .contact-faq-container h2 {
+        font-size: 36px;
+        margin-bottom: 28px;
+    }
+
+    .faq-item {
+        padding: 22px 0;
+    }
+
+    .faq-item h3 {
+        font-size: 24px;
+        line-height: 1.25;
+    }
+
+    .faq-item p {
+        font-size: 13.5px;
     }
 
 }
