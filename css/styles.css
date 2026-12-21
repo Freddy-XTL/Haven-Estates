@@ -1980,6 +1980,128 @@ header {
 
 }
 
+/* =====================================
+   PROPERTIES PAGE - RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 900px) {
+
+    .properties-hero {
+        padding: 64px 7.3%;
+        min-height: auto;
+    }
+
+    .properties-hero-content h1 {
+        font-size: 52px;
+    }
+
+    .properties-listing {
+        padding: 32px 7.3% 64px;
+    }
+
+    .property-filter {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .listing-header {
+        margin: 48px 0 24px;
+    }
+
+    .property-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    /* Hero Section */
+    .properties-hero {
+        padding: 48px 24px 44px;
+        min-height: auto;
+    }
+
+    .properties-hero-content p {
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        margin-bottom: 18px;
+    }
+
+    .properties-hero-content h1 {
+        font-size: 40px;
+        line-height: 1.08;
+        margin-bottom: 16px;
+    }
+
+    .properties-hero-content h4 {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    /* Listing Wrapper */
+    .properties-listing {
+        padding: 24px 24px 56px;
+    }
+
+    /* Filter Card */
+    .property-filter {
+        grid-template-columns: 1fr;
+        padding: 22px 20px;
+        gap: 16px;
+    }
+
+    .filter-group label {
+        font-size: 11px;
+    }
+
+    .filter-group select {
+        height: 46px;
+        font-size: 13.5px;
+    }
+
+    .filter-actions {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        margin-top: 4px;
+    }
+
+    .search-property-btn {
+        width: fit-content;
+        min-width: 210px;
+        padding: 15px 28px;
+    }
+
+    .reset-filter-btn {
+        padding: 4px 0;
+    }
+
+    /* Listing Header */
+    .listing-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        margin: 36px 0 22px;
+    }
+
+    /* Property Cards Grid */
+    .property-cards {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .property-content {
+        padding: 22px;
+    }
+
+    .property-title {
+        font-size: 1.35rem;
+    }
+
+}
+
 
 
 /* =====================================
